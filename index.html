@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nokia | Heritage & Innovation</title>
+    <meta name="description" content="A premium 3D portfolio showcasing Nokia's legendary past and futuristic vision. Connecting people, redefining the future.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="loader" class="loader-wrapper">
+        <div class="loader-content">
+            <div class="nokia-logo-anim">NOKIA</div>
+            <div class="loader-bar-container">
+                <div class="loader-bar"></div>
+            </div>
+            <p>Connecting People...</p>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <svg viewBox="0 0 100 20" class="nokia-svg-logo">
+                    <path d="M0 20V0h4.2l6.5 10.8V0h3.8v20h-4.2L3.8 9.2V20H0zm20.8 0V0h3.8v20h-3.8zm15.4-8.8l7.2 8.8h-4.8l-5.6-7V20h-3.8V0h3.8l8.4 10.4V0h3.8v20h-3.8l-5.2-6.4zM55 20V0h3.8v20H55zm15.4-8.8l7.2 8.8h-4.8l-5.6-7V20h-3.8V0h3.8l8.4 10.4V0h3.8v20h-3.8l-5.2-6.4z" fill="currentColor"/>
+                </svg>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" data-route="home">Home</a></li>
+                <li><a href="#archive" data-route="archive">Archive</a></li>
+                <li><a href="#wiki" data-route="wiki">Wiki</a></li>
+                <li><a href="#customizer" data-route="customizer">Labs</a></li>
+                <li><a href="#simulator" data-route="simulator">Sim</a></li>
+                <li><a href="#terminal" data-route="terminal">OS</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button id="lang-toggle" class="btn-icon">UZ</button>
+                <div class="nav-cta">
+                    <button class="btn-primary" data-uz="Bog'lanish">Connect</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <div id="threejs-container"></div>
+            <div class="hero-content">
+                <h1 class="reveal-up">Legendary <span>Reliability.</span></h1>
+                <h1 class="reveal-up" style="transition-delay: 0.2s">Infinite <span>Possibilities.</span></h1>
+                <p class="hero-description reveal-up" style="transition-delay: 0.4s">Explore the evolution of a brand that connected the world, from the unbreakable 3310 to the visionary future of mobile technology.</p>
+                <div class="hero-actions reveal-up" style="transition-delay: 0.6s">
+                    <a href="#heritage" class="btn-outline">The Legacy</a>
+                    <a href="#future" class="btn-glow">The Vision</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll to Explore</span>
+                <div class="mouse"></div>
+            </div>
+        </section>
+
+        <section id="heritage" class="heritage">
+            <div class="container">
+                <div class="section-badge reveal-up">Heritage</div>
+                <h2 class="section-title reveal-up">The Icons That <span>Built Us</span></h2>
+                <div class="timeline">
+                    <div class="timeline-item reveal-left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>1998</h3>
+                            <h4>Nokia 5110</h4>
+                            <p>Introducing the world to Xpress-on covers and the legendary Snake game.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal-left" style="transition-delay: 0.2s">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>2000</h3>
+                            <h4>Nokia 3310</h4>
+                            <p>The "unbreakable" icon. Over 126 million units sold, defining a generation.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal-left" style="transition-delay: 0.4s">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>2005</h3>
+                            <h4>Nokia N-Series</h4>
+                            <p>The first "multimedia computers" in your pocket, with Carl Zeiss optics.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="history-grid reveal-up">
+                    <div class="history-card">
+                        <div class="h-year">1865</div>
+                        <p>Nokia was founded as a single paper mill operation in Finland.</p>
+                    </div>
+                    <div class="history-card">
+                        <div class="h-year">1992</div>
+                        <p>The first digital handheld GSM phone, the Nokia 1011, is released.</p>
+                    </div>
+                    <div class="history-card">
+                        <div class="h-year">1998</div>
+                        <p>Nokia becomes the world's best-selling mobile phone brand.</p>
+                    </div>
+                    <div class="history-card">
+                        <div class="h-year">2013</div>
+                        <p>Lumia series pushes mobile photography boundaries with 41MP sensors.</p>
+                    </div>
+                    <div class="history-card">
+                        <div class="h-year">2017</div>
+                        <p>The return of the Nokia 3310 connects nostalgia with the modern era.</p>
+                    </div>
+                    <div class="history-card">
+                        <div class="h-year">2023</div>
+                        <p>A new brand identity is born, signaling our future as a B2B technology leader.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="marquee-wrapper">
+            <div class="marquee-content">
+                <span>Connecting People</span>
+                <span>Innovating for Good</span>
+                <span>Sustainability First</span>
+                <span>5G Infrastructure</span>
+                <span>Future of Mobile</span>
+                <span>Connecting People</span>
+                <span>Innovating for Good</span>
+            </div>
+        </div>
+
+        <section id="leadership" class="leadership">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <div class="section-badge">Leadership</div>
+                    <h2 class="section-title">The Minds <span>Driving Us</span></h2>
+                </div>
+                <div class="leader-grid">
+                    <div class="leader-card reveal-up">
+                        <div class="leader-avatar l-1"></div>
+                        <h3>Pekka Lundmark</h3>
+                        <p>President and CEO</p>
+                    </div>
+                    <div class="leader-card reveal-up" style="transition-delay: 0.1s">
+                        <div class="leader-avatar l-2"></div>
+                        <h3>Marco Wirén</h3>
+                        <p>Chief Financial Officer</p>
+                    </div>
+                    <div class="leader-card reveal-up" style="transition-delay: 0.2s">
+                        <div class="leader-avatar l-3"></div>
+                        <h3>Jenni Lukander</h3>
+                        <p>President of Nokia Technologies</p>
+                    </div>
+                    <div class="leader-card reveal-up" style="transition-delay: 0.3s">
+                        <div class="leader-avatar l-4"></div>
+                        <h3>Nishant Batra</h3>
+                        <p>Chief Strategy and Technology Officer</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="news" class="news">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <div class="section-badge">News</div>
+                    <h2 class="section-title">Latest <span>Insights</span></h2>
+                </div>
+                <div class="news-grid">
+                    <article class="news-item reveal-left">
+                        <div class="news-img img-1"></div>
+                        <div class="news-content">
+                            <span class="news-tag">Technology</span>
+                            <h3>Nokia and NASA to deploy first 4G on the Moon</h3>
+                            <p>Developing ultra-compact, space-hardened LTE solutions for lunar missions.</p>
+                            <a href="#" class="read-more">Learn More &rarr;</a>
+                        </div>
+                    </article>
+                    <article class="news-item reveal-left" style="transition-delay: 0.1s">
+                        <div class="news-img img-2"></div>
+                        <div class="news-content">
+                            <span class="news-tag">Sustainability</span>
+                            <h3>Targeting Net Zero Greenhouse Gas Emissions by 2040</h3>
+                            <p>Our commitment to circularity and energy efficiency across the ecosystem.</p>
+                            <a href="#" class="read-more">Learn More &rarr;</a>
+                        </div>
+                    </article>
+                    <article class="news-item reveal-left" style="transition-delay: 0.2s">
+                        <div class="news-img img-3"></div>
+                        <div class="news-content">
+                            <span class="news-tag">Innovation</span>
+                            <h3>Quantum-Safe Networks: Preparing for the Future</h3>
+                            <p>Securing global data infrastructure against the rise of quantum computing.</p>
+                            <a href="#" class="read-more">Learn More &rarr;</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="connecting-people">
+            <div class="container">
+                <div class="joining-hands-visual">
+                    <div class="hand left-hand"></div>
+                    <div class="hand right-hand"></div>
+                    <div class="connection-spark"></div>
+                </div>
+                <div class="connecting-text reveal-up">
+                    <h2>Connecting <span>People</span></h2>
+                    <p>It's not just a slogan. It's our DNA. We build technology that brings people together, bridging the gap between imagination and reality.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="innovation" class="innovation">
+            <div class="container">
+                <div class="grid-2">
+                    <div class="innovation-text">
+                        <div class="section-badge opacity-reveal">Innovation</div>
+                        <h2 class="section-title opacity-reveal">Pioneering <span>5G & Beyond</span></h2>
+                        <p class="opacity-reveal">Nokia isn't just about phones anymore. We are building the nervous system of the world, connecting trillions of devices with lightning-fast latency.</p>
+                        <ul class="feat-list opacity-reveal">
+                            <li><span class="icon">⚡</span> AI-Driven Network Optimization</li>
+                            <li><span class="icon">🌐</span> Global 5G Infrastructure</li>
+                            <li><span class="icon">🛰️</span> Industrial Grade Private Wireless</li>
+                        </ul>
+                    </div>
+                    <div class="innovation-visual">
+                        <div class="glass-card float-anim">
+                            <div class="network-node"></div>
+                            <h3>Network of Tomorrow</h3>
+                            <p>Real-time data processing for the global industrial revolution.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="specs" class="specs">
+            <div class="container">
+                <div class="section-badge reveal-up">Specifications</div>
+                <h2 class="section-title reveal-up">The Evolution of <span>Tech</span></h2>
+                <div class="specs-wrapper reveal-up">
+                    <table class="specs-table">
+                        <thead>
+                            <tr>
+                                <th>Feature</th>
+                                <th>Nokia 3310 (2000)</th>
+                                <th>Nokia N95 (2007)</th>
+                                <th>Nokia Future (2026)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Display</td>
+                                <td>84 x 48 monochrome</td>
+                                <td>2.6" QVGA (240x320)</td>
+                                <td>Quantum OLED Holographic</td>
+                            </tr>
+                            <tr>
+                                <td>Camera</td>
+                                <td>N/A</td>
+                                <td>5 MP, Carl Zeiss optics</td>
+                                <td>AI Neuro-Lens 200MP</td>
+                            </tr>
+                            <tr>
+                                <td>Connectivity</td>
+                                <td>Dual-band GSM</td>
+                                <td>HSDPA, Wi-Fi, GPS</td>
+                                <td>6G Quantum Mesh</td>
+                            </tr>
+                            <tr>
+                                <td>Battery Life</td>
+                                <td>260h standby</td>
+                                <td>215h standby</td>
+                                <td>Solar-Crystal (Infinite)</td>
+                            </tr>
+                            <tr>
+                                <td>Durability</td>
+                                <td>Indestructible</td>
+                                <td>Premium Slider</td>
+                                <td>Self-Healing Polycarbonate</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="impact" class="impact">
+            <div class="container">
+                <div class="section-badge reveal-up">Global Impact</div>
+                <h2 class="section-title reveal-up">Connecting <span>A Planet</span></h2>
+                <div class="stats-grid">
+                    <div class="stat-card reveal-up">
+                        <div class="stat-number">5B+</div>
+                        <p>People Connected</p>
+                    </div>
+                    <div class="stat-card reveal-up" style="transition-delay: 0.1s">
+                        <div class="stat-number">150+</div>
+                        <p>Countries Served</p>
+                    </div>
+                    <div class="stat-card reveal-up" style="transition-delay: 0.2s">
+                        <div class="stat-number">10K+</div>
+                        <p>Patents in 5G</p>
+                    </div>
+                    <div class="stat-card reveal-up" style="transition-delay: 0.3s">
+                        <div class="stat-number">100%</div>
+                        <p>Renewable Energy Vision</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="faq">
+            <div class="container">
+                <div class="section-badge reveal-up">Queries</div>
+                <h2 class="section-title reveal-up">Frequently Asked <span>Questions</span></h2>
+                <div class="faq-list">
+                    <div class="faq-item reveal-up">
+                        <div class="faq-toggle">
+                            <h3>Is the Nokia 3310 truly unbreakable?</h3>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-content">
+                            <p>While technically "unbreakable" was a meme, the 3310 was legendary for its robust build quality, easily surviving drops that would shatter modern smartphones.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item reveal-up" style="transition-delay: 0.1s">
+                        <div class="faq-toggle">
+                            <h3>What is Nokia's role in 5G?</h3>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-content">
+                            <p>Nokia is a world leader in 5G infrastructure, providing hardware and software that powers networks for millions of people globally.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item reveal-up" style="transition-delay: 0.2s">
+                        <div class="faq-toggle">
+                            <h3>Can I join Nokia?</h3>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-content">
+                            <p>Yes, Nokia is always looking for innovators. We have various career paths in engineering, design, and research.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item reveal-up" style="transition-delay: 0.3s">
+                        <div class="faq-toggle">
+                            <h3>Is Snake still playable?</h3>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-content">
+                            <p>Yes, Snake remains an iconic part of our heritage and is available in many modern iterations on our current devices.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item reveal-up" style="transition-delay: 0.4s">
+                        <div class="faq-toggle">
+                            <h3>What is Bell Labs?</h3>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-content">
+                            <p>Nokia Bell Labs is the world-renowned industrial research arm of Nokia, responsible for many of the world's most significant technological breakthroughs.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sustainability" class="sustainability">
+            <div class="container text-center">
+                <div class="eco-sphere" style="margin: 0 auto 3rem;"></div>
+                <div class="section-badge reveal-up">Sustainability</div>
+                <h2 class="section-title reveal-up">A Greener <span>Connection</span></h2>
+                <p class="hero-description reveal-up" style="margin: 0 auto 3rem;">We are committed to a circular economy. By 2030, we aim to have 100% of our products being recyclable or reusable.</p>
+                <div class="sust-features">
+                    <div class="s-feat reveal-up">
+                        <h4>0% Plastic Packaging</h4>
+                        <p>Eliminating single-use plastics from all retail boxes by 2025.</p>
+                    </div>
+                    <div class="s-feat reveal-up" style="transition-delay: 0.1s">
+                        <h4>Carbon Neutrality</h4>
+                        <p>Reaching Net Zero Greenhouse Gas emissions by 2040.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="partners">
+            <div class="container">
+                <div class="partners-row marquee-content">
+                    <span class="partner-logo">NASA</span>
+                    <span class="partner-logo">Google Cloud</span>
+                    <span class="partner-logo">Microsoft Azure</span>
+                    <span class="partner-logo">T-Mobile</span>
+                    <span class="partner-logo">Vodafone</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="careers" class="careers">
+            <div class="container">
+                <div class="career-banner reveal-up">
+                    <div class="career-text">
+                        <h2>Build the <span>Future</span></h2>
+                        <p>Join a team of visionaries redefining connectivity and human-machine interaction.</p>
+                        <button class="btn-glow">View Open Roles</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic Views -->
+        <section id="archive-view" class="archive-section" style="display: none;">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">Archive</div>
+                    <h2 class="section-title">The Complete <span>Product Library</span></h2>
+                    <div class="search-wrap mt-8">
+                        <input type="text" id="archive-search" class="search-input w-full" placeholder="Search products (e.g. 3310, N95, E71)...">
+                    </div>
+                </div>
+                <div id="archive-grid" class="archive-grid"></div>
+            </div>
+        </section>
+
+        <section id="wiki-view" class="wiki-section" style="display: none;">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">Wiki</div>
+                    <h2 class="section-title">Nokia <span>Knowledge Base</span></h2>
+                    <div class="search-wrap mt-8">
+                        <input type="text" id="wiki-search" class="search-input w-full" placeholder="Search technical entries (e.g. 6G, Bell Labs)...">
+                    </div>
+                </div>
+                <div id="wiki-grid" class="wiki-grid"></div>
+            </div>
+        </section>
+
+        <!-- Interactive Extensions -->
+        <section id="customizer" class="customizer-section bg-grid" style="display: none;">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">Labs</div>
+                    <h2 class="section-title">3D Phone <span>Customizer</span></h2>
+                </div>
+                <div class="custom-grid">
+                    <div id="custom-canvas-container" class="nokia-card p-0 overflow-hidden" style="height: 600px;"></div>
+                    <div class="custom-ui">
+                        <div class="custom-item">
+                            <h4>Body Material</h4>
+                            <div class="color-picker" id="mat-picker">
+                                <div class="color-swatch active" style="background: #005aff;" data-mat="titanium"></div>
+                                <div class="color-swatch" style="background: #ffffff;" data-mat="ceramic"></div>
+                                <div class="color-swatch" style="background: #000000;" data-mat="carbon"></div>
+                                <div class="color-swatch" style="background: #10b981;" data-mat="eco"></div>
+                            </div>
+                        </div>
+                        <div class="custom-item">
+                            <h4>Hologram Intensity</h4>
+                            <input type="range" min="0" max="100" value="50" class="w-full" id="holo-range">
+                        </div>
+                        <div class="custom-item">
+                            <h4>Module Slot A</h4>
+                            <select class="search-input" id="module-a">
+                                <option>Ultra-Wide Camera</option>
+                                <option>LiDAR Scanner</option>
+                                <option>Macro Lens</option>
+                            </select>
+                        </div>
+                        <button class="neo-btn w-full mt-4">Generate Build</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="simulator" class="archive-section bg-dots" style="display: none;">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">Simulation</div>
+                    <h2 class="section-title">Network <span>Graph 1.0</span></h2>
+                </div>
+                <div id="net-sim-canvas" class="net-sim mt-8"></div>
+                <div class="text-center mt-8">
+                    <p class="text-dim">Real-time simulation of 100+ global traffic nodes using Nokia's 6G optimization logic.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="terminal" class="wiki-section" style="display: none;">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">OS</div>
+                    <h2 class="section-title">Future <span>Terminal</span></h2>
+                </div>
+                <div class="terminal-window mt-8" id="terminal-output">
+                    <div class="terminal-line">Nokia OS v6.0.4 - Initializing...</div>
+                    <div class="terminal-line">Type 'help' to see available commands.</div>
+                </div>
+                <div class="terminal-input-row px-4 py-2 bg-black border rounded-bl rounded-br">
+                    <span>></span>
+                    <input type="text" class="terminal-input" id="terminal-input" autofocus>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="future">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <svg viewBox="0 0 100 20" class="nokia-svg-logo footer-logo">
+                        <path d="M0 20V0h4.2l6.5 10.8V0h3.8v20h-4.2L3.8 9.2V20H0zm20.8 0V0h3.8v20h-3.8zm15.4-8.8l7.2 8.8h-4.8l-5.6-7V20h-3.8V0h3.8l8.4 10.4V0h3.8v20h-3.8l-5.2-6.4zM55 20V0h3.8v20H55zm15.4-8.8l7.2 8.8h-4.8l-5.6-7V20h-3.8V0h3.8l8.4 10.4V0h3.8v20h-3.8l-5.2-6.4z" fill="currentColor"/>
+                    </svg>
+                    <p>Connecting people through technology, innovation, and trust since 1865.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#">Products</a></li>
+                        <li><a href="#">Innovation</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Investors</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Stay Connected</h4>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="Your email address">
+                        <button type="submit">Join</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Nokia Portfolio Concept. Built for the future.</p>
+                <div class="socials">
+                    <a href="#">LN</a>
+                    <a href="#">TW</a>
+                    <a href="#">IG</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="btn-icon back-to-top" title="Back to Top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <!-- Three.js Library -->
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
